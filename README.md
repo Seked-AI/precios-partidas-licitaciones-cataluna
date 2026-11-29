@@ -1,4 +1,4 @@
-# Precios de partidas de obra en licitaciones públicas de Cataluña (BEDEC)
+# Precios de partidas de obra en licitaciones públicas de Cataluña (BEDEC) y productos que las cumplen
 
 Precios unitarios reales de **150 partidas de obra** (códigos BEDEC del ITeC) extraídos de **808 presupuestos de licitaciones públicas** publicados en la [Plataforma de serveis de contractació pública](https://contractaciopublica.cat), 2022–2026.
 
@@ -10,9 +10,27 @@ Mantenido por [Seked](https://seked.co). Ficha completa de cada partida, con la 
 
 El BEDEC cambió su codificación (por ejemplo, K21A3011 pasó a P2140-4RRN). La columna `codigos_antiguos` solo se rellena cuando un presupuesto público muestra el código antiguo seguido exactamente del mismo texto de partida (36 partidas). Excepción: P846-9JO5 ↔ E8449220/K8449220 tiene la misma especificación con la redacción anterior del BEDEC. Los precios son solo los publicados con el código nuevo.
 
+## Productos que cumplen cada partida
+
+Para 10 partidas de aislamiento acústico y tabiquería de placa de yeso laminado, comprobamos producto a producto si cumple los requisitos de la partida (material, espesor, conductividad λ, Euroclase) según la ficha técnica pública del fabricante. Archivo: `productos_por_partida.csv` (60 comprobaciones, cada una con su ficha técnica). Un λ menor (mejor) que el exigido cumple; uno mayor no.
+
+| Partida | Productos que cumplen | Cumplen prestaciones, otro espesor | No cumplen |
+|---|---|---|---|
+| [Lana mineral 40 mm en tabique PYL](https://seked.co/partidas/aislamiento-acustico-tabique-pyl-lana-mineral-40-mm/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211 | Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P) | Knauf Insulation Ultracoustic Neo P |
+| [Lana mineral 50 mm en tabique PYL](https://seked.co/partidas/aislamiento-acustico-tabique-pyl-lana-mineral-50-mm/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Ursa URSA TERRA T18P (panel) / T18R (enrollado) | Isover arena APTA | Knauf Insulation Ultracoustic Neo P |
+| [Lana mineral 60 mm en tabique PYL: 9,19–13,30 €/m²](https://seked.co/partidas/aislamiento-acustico-tabique-pyl-lana-mineral-60-mm/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211 | Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado) | Knauf Insulation Ultracoustic Neo P |
+| [Lana mineral 80 mm en tabique PYL](https://seked.co/partidas/aislamiento-acustico-tabique-pyl-lana-mineral-80-mm/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211 | Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P) | Knauf Insulation Ultracoustic Neo P |
+| [Lana de roca 70 kg/m³ 60 mm: ~15,07 €/m² (referencia)](https://seked.co/partidas/aislamiento-tabique-panel-lana-de-roca-alta-densidad-60-mm/) | Rockwool Alpharock Premium | — | Rockwool Rockcalm 211; Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P |
+| [Lana mineral 100 mm en trasdosado](https://seked.co/partidas/aislamiento-trasdosado-autoportante-lana-mineral-100-mm/) | Rockwool Alpharock Premium; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P | Rockwool Rockcalm 211; Isover arena APTA | — |
+| [Tabique PYL 13+13+46+13+13 EI-60](https://seked.co/partidas/tabique-multiple-pyl-13-13-46-13-13-lana-mineral/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado) | Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P | — |
+| [Tabique PYL 15+46+15 con lana mineral](https://seked.co/partidas/tabique-pyl-15-46-15-lana-mineral/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado) | Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P | — |
+| [Tabique PYL 15+70+15 con lana mineral](https://seked.co/partidas/tabique-pyl-15-70-15-lana-mineral/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P | — | — |
+| [Techo flotante PYL con lana mineral 60 mm](https://seked.co/partidas/techo-flotante-pyl-lana-mineral-60-mm/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Knauf Insulation Ultracoustic Neo P | Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado) | — |
+
 ## Archivos
 
 - `partidas.csv`: una fila por partida: código BEDEC, código antiguo (si se ha podido comprobar), descripción, unidad, mediana, mínimo, máximo, nº de licitaciones y enlaces a la ficha en castellano y catalán.
+- `productos_por_partida.csv`: una fila por partida y producto: requisitos, fabricante, producto, resultado (cumple / cumple prestaciones con otro espesor / no cumple / a confirmar), motivo y enlace a la ficha técnica.
 - `precios_por_licitacion.csv`: una fila por precio observado: presupuesto, año, código, precio, página y comprobación, documento y licitación.
 
 ## Partidas

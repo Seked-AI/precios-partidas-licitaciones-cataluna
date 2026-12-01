@@ -6,6 +6,8 @@ Cada precio está comprobado en el propio documento (cantidad × precio = import
 
 Mantenido por [Seked](https://seked.co). Ficha completa de cada partida, con la tabla de fuentes, en [seked.co/partidas](https://seked.co/partidas/). Metodología: [seked.co/partidas/metodologia](https://seked.co/partidas/metodologia/).
 
+Una página por partida, con su precio mediano y el enlace a la ficha de Seked: [carpeta `partidas/`](partidas/).
+
 ## Códigos antiguos
 
 El BEDEC cambió su codificación (por ejemplo, K21A3011 pasó a P2140-4RRN). La columna `codigos_antiguos` solo se rellena cuando un presupuesto público muestra el código antiguo seguido exactamente del mismo texto de partida (36 partidas). Excepción: P846-9JO5 ↔ E8449220/K8449220 tiene la misma especificación con la redacción anterior del BEDEC. Los precios son solo los publicados con el código nuevo.

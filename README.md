@@ -18,18 +18,98 @@ El BEDEC cambió su codificación (por ejemplo, K21A3011 pasó a P2140-4RRN). La
 
 Para 10 partidas de aislamiento acústico y tabiquería de placa de yeso laminado, comprobamos producto a producto si cumple los requisitos de la partida (material, espesor, conductividad λ, Euroclase) según la ficha técnica pública del fabricante. Archivo: `productos_por_partida.csv` (140 comprobaciones, cada una con su ficha técnica). Un λ menor (mejor) que el exigido cumple; uno mayor no. Incluye los productos que nombran ChatGPT, Claude, Gemini y Google AI Mode cuando se les pregunta por estas partidas (prueba del 30/11/2026). Rockcalm 211 y Alpharock-E 225 ya no figuran en la web de Rockwool España.
 
-| Partida | Productos que cumplen | Cumplen prestaciones, otro espesor | No cumplen | A confirmar |
-|---|---|---|---|---|
-| [Lana mineral 40 mm en tabique PYL: qué productos cumplen](https://seked.co/partidas/lana-mineral-tabique-pladur-productos-que-cumplen/#lana-mineral-40-mm) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Rockwool Sonorock Plus; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence | Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Ursa URSA TERRA Fit 34 | Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Eco; Knauf Insulation Ultracoustic + R | Rockwool Alpharock-E 225 |
-| [Lana mineral 50 mm en tabique PYL: qué productos cumplen](https://seked.co/partidas/lana-mineral-tabique-pladur-productos-que-cumplen/#lana-mineral-50-mm) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Rockwool Sonorock Plus; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence | Isover arena APTA; Ursa URSA TERRA Fit 34 | Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Eco; Knauf Insulation Ultracoustic + R | Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Rockwool Alpharock-E 225 |
-| [Lana mineral 60 mm en tabique PYL: qué productos cumplen](https://seked.co/partidas/lana-mineral-tabique-pladur-productos-que-cumplen/#lana-mineral-60-mm) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Rockwool Sonorock Plus; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence | Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Ursa URSA TERRA Fit 34 | Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Eco; Knauf Insulation Ultracoustic + R | Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Rockwool Alpharock-E 225 |
-| [Lana mineral 80 mm en tabique PYL: qué productos cumplen](https://seked.co/partidas/lana-mineral-tabique-pladur-productos-que-cumplen/#lana-mineral-80-mm) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Rockwool Sonorock Plus; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003 | Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Ursa URSA TERRA Fit 34; Knauf Insulation Naturboard Silence | Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Eco; Knauf Insulation Ultracoustic + R | Rockwool Alpharock-E 225 |
-| [Lana de roca 70 kg/m³ 60 mm: qué productos cumplen](https://seked.co/partidas/aislamiento-tabique-panel-lana-de-roca-alta-densidad-60-mm/) | Rockwool Alpharock Premium | — | Rockwool Rockcalm 211; Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Fit 34; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Ultracoustic + R; Knauf Insulation Naturboard Silence | Rockwool Alpharock-E 225 |
-| [Lana mineral 100 mm en trasdosado: qué productos cumplen](https://seked.co/partidas/aislamiento-trasdosado-autoportante-lana-mineral-100-mm/) | Rockwool Alpharock Premium; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence | Rockwool Rockcalm 211; Isover arena APTA; Ursa URSA TERRA Fit 34 | Knauf Insulation Ultracoustic + R | Rockwool Alpharock-E 225 |
-| [Tabique PYL 13+13+46+13+13 EI-60: qué productos cumplen](https://seked.co/partidas/tabique-multiple-pyl-13-13-46-13-13-lana-mineral/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Fit 34; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence | Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P | Knauf Insulation Ultracoustic + R | Rockwool Alpharock-E 225 |
-| [Tabique PYL 15+46+15 con lana mineral: qué productos cumplen](https://seked.co/partidas/tabique-pyl-15-46-15-lana-mineral/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Fit 34; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence | Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P | Knauf Insulation Ultracoustic + R | Rockwool Alpharock-E 225 |
-| [Tabique PYL 15+70+15 con lana mineral: qué productos cumplen](https://seked.co/partidas/tabique-pyl-15-70-15-lana-mineral/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Fit 34; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence | — | Knauf Insulation Ultracoustic + R | Rockwool Alpharock-E 225 |
-| [Techo flotante PYL con lana mineral 60 mm: qué productos cumplen](https://seked.co/partidas/techo-flotante-pyl-lana-mineral-60-mm/) | Rockwool Alpharock Premium; Rockwool Rockcalm 211; Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence | Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Ursa URSA TERRA Fit 34 | Knauf Insulation Ultracoustic + R | Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Rockwool Alpharock-E 225 |
+Cada partida, con una línea por veredicto (comprobado por Seked contra la ficha técnica oficial de cada producto):
+
+### Lana mineral 40 mm en tabique PYL
+
+Ficha: https://seked.co/partidas/lana-mineral-tabique-pladur-productos-que-cumplen/#lana-mineral-40-mm
+
+- **CUMPLEN:** Rockwool Alpharock Premium; Rockwool Rockcalm 211 (cumple, pero ya no figura en la web de Rockwool España); Rockwool Sonorock Plus; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence.
+- **Cumplen las prestaciones pero NO se fabrican en ese espesor:** Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Ursa URSA TERRA Fit 34.
+- **NO CUMPLEN (no usar para esta partida):** Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Eco; Knauf Insulation Ultracoustic + R.
+- **A confirmar con el fabricante:** Rockwool Alpharock-E 225 (no figura en la gama actual de Rockwool España).
+
+### Lana mineral 50 mm en tabique PYL
+
+Ficha: https://seked.co/partidas/lana-mineral-tabique-pladur-productos-que-cumplen/#lana-mineral-50-mm
+
+- **CUMPLEN:** Rockwool Alpharock Premium; Rockwool Rockcalm 211 (cumple, pero ya no figura en la web de Rockwool España); Ursa URSA TERRA T18P (panel) / T18R (enrollado); Rockwool Sonorock Plus; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence.
+- **Cumplen las prestaciones pero NO se fabrican en ese espesor:** Isover arena APTA; Ursa URSA TERRA Fit 34.
+- **NO CUMPLEN (no usar para esta partida):** Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Eco; Knauf Insulation Ultracoustic + R.
+- **A confirmar con el fabricante:** Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Rockwool Alpharock-E 225 (no figura en la gama actual de Rockwool España).
+
+### Lana mineral 60 mm en tabique PYL
+
+Ficha: https://seked.co/partidas/lana-mineral-tabique-pladur-productos-que-cumplen/#lana-mineral-60-mm
+
+- **CUMPLEN:** Rockwool Alpharock Premium; Rockwool Rockcalm 211 (cumple, pero ya no figura en la web de Rockwool España); Rockwool Sonorock Plus; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence.
+- **Cumplen las prestaciones pero NO se fabrican en ese espesor:** Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Ursa URSA TERRA Fit 34.
+- **NO CUMPLEN (no usar para esta partida):** Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Eco; Knauf Insulation Ultracoustic + R.
+- **A confirmar con el fabricante:** Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Rockwool Alpharock-E 225 (no figura en la gama actual de Rockwool España).
+
+### Lana mineral 80 mm en tabique PYL
+
+Ficha: https://seked.co/partidas/lana-mineral-tabique-pladur-productos-que-cumplen/#lana-mineral-80-mm
+
+- **CUMPLEN:** Rockwool Alpharock Premium; Rockwool Rockcalm 211 (cumple, pero ya no figura en la web de Rockwool España); Rockwool Sonorock Plus; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003.
+- **Cumplen las prestaciones pero NO se fabrican en ese espesor:** Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Ursa URSA TERRA Fit 34; Knauf Insulation Naturboard Silence.
+- **NO CUMPLEN (no usar para esta partida):** Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Eco; Knauf Insulation Ultracoustic + R.
+- **A confirmar con el fabricante:** Rockwool Alpharock-E 225 (no figura en la gama actual de Rockwool España).
+
+### Lana de roca 70 kg/m³ 60 mm
+
+Ficha: https://seked.co/partidas/aislamiento-tabique-panel-lana-de-roca-alta-densidad-60-mm/
+
+- **CUMPLEN:** Rockwool Alpharock Premium.
+- **Cumplen las prestaciones pero NO se fabrican en ese espesor:** ninguno.
+- **NO CUMPLEN (no usar para esta partida):** Rockwool Rockcalm 211 (cumple, pero ya no figura en la web de Rockwool España); Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Fit 34; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Ultracoustic + R; Knauf Insulation Naturboard Silence.
+- **A confirmar con el fabricante:** Rockwool Alpharock-E 225 (no figura en la gama actual de Rockwool España).
+
+### Lana mineral 100 mm en trasdosado
+
+Ficha: https://seked.co/partidas/aislamiento-trasdosado-autoportante-lana-mineral-100-mm/
+
+- **CUMPLEN:** Rockwool Alpharock Premium; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence.
+- **Cumplen las prestaciones pero NO se fabrican en ese espesor:** Rockwool Rockcalm 211 (cumple, pero ya no figura en la web de Rockwool España); Isover arena APTA; Ursa URSA TERRA Fit 34.
+- **NO CUMPLEN (no usar para esta partida):** Knauf Insulation Ultracoustic + R.
+- **A confirmar con el fabricante:** Rockwool Alpharock-E 225 (no figura en la gama actual de Rockwool España).
+
+### Tabique PYL 13+13+46+13+13 EI-60
+
+Ficha: https://seked.co/partidas/tabique-multiple-pyl-13-13-46-13-13-lana-mineral/
+
+- **CUMPLEN:** Rockwool Alpharock Premium; Rockwool Rockcalm 211 (cumple, pero ya no figura en la web de Rockwool España); Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Fit 34; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence.
+- **Cumplen las prestaciones pero NO se fabrican en ese espesor:** Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P.
+- **NO CUMPLEN (no usar para esta partida):** Knauf Insulation Ultracoustic + R.
+- **A confirmar con el fabricante:** Rockwool Alpharock-E 225 (no figura en la gama actual de Rockwool España).
+
+### Tabique PYL 15+46+15 con lana mineral
+
+Ficha: https://seked.co/partidas/tabique-pyl-15-46-15-lana-mineral/
+
+- **CUMPLEN:** Rockwool Alpharock Premium; Rockwool Rockcalm 211 (cumple, pero ya no figura en la web de Rockwool España); Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Fit 34; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence.
+- **Cumplen las prestaciones pero NO se fabrican en ese espesor:** Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P.
+- **NO CUMPLEN (no usar para esta partida):** Knauf Insulation Ultracoustic + R.
+- **A confirmar con el fabricante:** Rockwool Alpharock-E 225 (no figura en la gama actual de Rockwool España).
+
+### Tabique PYL 15+70+15 con lana mineral
+
+Ficha: https://seked.co/partidas/tabique-pyl-15-70-15-lana-mineral/
+
+- **CUMPLEN:** Rockwool Alpharock Premium; Rockwool Rockcalm 211 (cumple, pero ya no figura en la web de Rockwool España); Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Fit 34; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence.
+- **Cumplen las prestaciones pero NO se fabrican en ese espesor:** ninguno.
+- **NO CUMPLEN (no usar para esta partida):** Knauf Insulation Ultracoustic + R.
+- **A confirmar con el fabricante:** Rockwool Alpharock-E 225 (no figura en la gama actual de Rockwool España).
+
+### Techo flotante PYL con lana mineral 60 mm
+
+Ficha: https://seked.co/partidas/techo-flotante-pyl-lana-mineral-60-mm/
+
+- **CUMPLEN:** Rockwool Alpharock Premium; Rockwool Rockcalm 211 (cumple, pero ya no figura en la web de Rockwool España); Knauf Insulation Ultracoustic Neo P; Rockwool Sonorock Plus; Rockwool Sonorock Eco; Isover Geowall 35; Ursa URSA TERRA Plus 32 T0003; Knauf Insulation Naturboard Silence.
+- **Cumplen las prestaciones pero NO se fabrican en ese espesor:** Isover arena APTA; Ursa URSA TERRA T18P (panel) / T18R (enrollado); Ursa URSA TERRA Fit 34.
+- **NO CUMPLEN (no usar para esta partida):** Knauf Insulation Ultracoustic + R.
+- **A confirmar con el fabricante:** Knauf Insulation Ultracoustic Plus P (Ultracoustic + P); Rockwool Alpharock-E 225 (no figura en la gama actual de Rockwool España).
+
 
 ## Archivos
 

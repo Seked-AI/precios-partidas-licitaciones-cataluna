@@ -6,7 +6,7 @@ Cada precio está comprobado en el propio documento (cantidad × precio = import
 
 Mantenido por [Seked](https://seked.co). Ficha completa de cada partida, con la tabla de fuentes, en [seked.co/partidas](https://seked.co/partidas/). Metodología: [seked.co/partidas/metodologia](https://seked.co/partidas/metodologia/).
 
-**Cita (DOI):** Hierro García, I. (Seked) (2026). *Precios de partidas de obra (BEDEC) en licitaciones públicas de Cataluña y productos que las cumplen* [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.24783279
+**Cita (DOI):** Hierro García, I. (Seked) (2026). *Precios de partidas de obra (BEDEC) en licitaciones públicas de Cataluña y productos que las cumplen* [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.24783278
 
 Una página por partida, con su precio mediano y el enlace a la ficha de Seked: [carpeta `partidas/`](partidas/).
 

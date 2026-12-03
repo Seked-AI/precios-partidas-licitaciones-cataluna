@@ -44,7 +44,7 @@ Una página por partida, con el precio mediano en presupuestos de licitaciones p
 | [P21GL-HCXQ](P21GL-HCXQ.md) | Arranque de línea eléctrica sobre bandeja | 0,64 €/m | 4 |
 | [P21GL-HCXV](P21GL-HCXV.md) | Arranque de línea eléctrica entubada | 0,15 €/m | 4 |
 | [P21GN-4RUK](P21GN-4RUK.md) | Arranque de luminaria de superficie | 2,93 €/ud | 4 |
-| [P21GP-4RVM](P21GP-4RVM.md) | Arranque de instalación de agua (100 m2) | 271,59 €/ud | 8 |
+| [P21GP-4RVM](P21GP-4RVM.md) | Arranque de instalación de agua (100 m2) | 271,59 €/ud | 10 |
 | [P21GS-4RVA](P21GS-4RVA.md) | Arranque de bidé | 13,04 €/ud | 3 |
 | [P21GS-4RVE](P21GS-4RVE.md) | Arranque de fregadero | 16,10 €/ud | 6 |
 | [P21GS-4RVG](P21GS-4RVG.md) | Arranque de lavabo | 19,24 €/ud | 14 |
@@ -72,7 +72,7 @@ Una página por partida, con el precio mediano en presupuestos de licitaciones p
 | [P7DB-65O3](P7DB-65O3.md) | Sellado intumescente de paso de instalaciones | 319,04 €/m² | 4 |
 | [P811-3FBV](P811-3FBV.md) | Enfoscado maestreado en pared interior | 22,06 €/m² | 3 |
 | [P815-3FMP](P815-3FMP.md) | Enlucido de yeso maestreado, acabado con escayola | 16,25 €/m² | 6 |
-| [P815-3FMX](P815-3FMX.md) | Enlucido de yeso a buena vista, acabado escayola | 8,80 €/m² | 4 |
+| [P815-3FMX](P815-3FMX.md) | Enlucido de yeso a buena vista, acabado escayola | 9,45 €/m² | 5 |
 | [P815-3FMZ](P815-3FMZ.md) | Enlucido de yeso en techo | 10,30 €/m² | 3 |
 | [P815-3FN4](P815-3FN4.md) | Enlucido de yeso maestreado, acabado con yeso C6 | 14,49 €/m² | 4 |
 | [P815-3FNC](P815-3FNC.md) | Enlucido de yeso en paramento vertical | 10,06 €/m² | 4 |
@@ -91,8 +91,8 @@ Una página por partida, con el precio mediano en presupuestos de licitaciones p
 | [P89I-4V8J](P89I-4V8J.md) | Pintura plástica tixotrópica en techo de yeso | 9,59 €/m² | 5 |
 | [P89I-4V8K](P89I-4V8K.md) | Pintura plástica tixotrópica en pared de yeso | 7,75 €/m² | 3 |
 | [P89I-4V8P](P89I-4V8P.md) | Pintura acrílica en pared de yeso, dos capas | 10,30 €/m² | 7 |
-| [P89I-4V8R](P89I-4V8R.md) | Pintura plástica lisa en techo de yeso | 6,64 €/m² | 17 |
-| [P89I-4V8T](P89I-4V8T.md) | Pintura plástica lisa en pared de yeso | 5,82 €/m² | 15 |
+| [P89I-4V8R](P89I-4V8R.md) | Pintura plástica lisa en techo de yeso | 6,65 €/m² | 18 |
+| [P89I-4V8T](P89I-4V8T.md) | Pintura plástica lisa en pared de yeso | 5,70 €/m² | 18 |
 | [P89I-4V8X](P89I-4V8X.md) | Pintura plástica en pared de yeso | 5,49 €/m² | 4 |
 | [P8A4-AKV8](P8A4-AKV8.md) | Protección superficial de madera con lasur | 7,21 €/m² | 3 |
 | [P93G-57Q2](P93G-57Q2.md) | Recrecido de mortero de cemento de 4 cm | 13,01 €/m² | 5 |

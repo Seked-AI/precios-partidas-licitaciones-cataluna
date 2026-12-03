@@ -6,6 +6,8 @@ Cada precio está comprobado en el propio documento (cantidad × precio = import
 
 Mantenido por [Seked](https://seked.co). Ficha completa de cada partida, con la tabla de fuentes, en [seked.co/partidas](https://seked.co/partidas/). Metodología: [seked.co/partidas/metodologia](https://seked.co/partidas/metodologia/).
 
+**Cita (DOI):** Hierro García, I. (Seked) (2026). *Precios de partidas de obra (BEDEC) en licitaciones públicas de Cataluña y productos que las cumplen* [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.24783279
+
 Una página por partida, con su precio mediano y el enlace a la ficha de Seked: [carpeta `partidas/`](partidas/).
 
 Qué lana mineral cumple en tabique de pladur, por espesor (40, 50, 60 y 80 mm): [productos/lana-mineral-tabique-pladur.md](productos/lana-mineral-tabique-pladur.md).

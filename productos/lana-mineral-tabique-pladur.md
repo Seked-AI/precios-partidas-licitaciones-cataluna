@@ -10,19 +10,19 @@ Partida: aislamiento acústico en tabique de placa de yeso laminado (pladur) con
 |---|---|---|---|---|---|
 | Rockwool | Alpharock Premium | **Cumple** | **Cumple** | **Cumple** | **Cumple** |
 | Rockwool | Rockcalm 211 | **Cumple\*** | **Cumple\*** | **Cumple\*** | **Cumple\*** |
-| Isover | arena APTA | Otro espesor | Otro espesor | Otro espesor | Otro espesor |
-| Ursa | URSA TERRA T18P (panel) / T18R (enrollado) | Otro espesor | **Cumple** | Otro espesor | Otro espesor |
-| Knauf Insulation | Ultracoustic Plus P (Ultracoustic + P) | Otro espesor | A confirmar | A confirmar | Otro espesor |
+| Isover | arena APTA | No: otro espesor | No: otro espesor | No: otro espesor | No: otro espesor |
+| Ursa | URSA TERRA T18P (panel) / T18R (enrollado) | No: otro espesor | **Cumple** | No: otro espesor | No: otro espesor |
+| Knauf Insulation | Ultracoustic Plus P (Ultracoustic + P) | No: otro espesor | A confirmar | A confirmar | No: otro espesor |
 | Knauf Insulation | Ultracoustic Neo P | No cumple | No cumple | No cumple | No cumple |
 | Rockwool | Sonorock Plus | **Cumple** | **Cumple** | **Cumple** | **Cumple** |
 | Rockwool | Sonorock Eco | No cumple | No cumple | No cumple | No cumple |
 | Isover | Geowall 35 | **Cumple** | **Cumple** | **Cumple** | **Cumple** |
-| Ursa | URSA TERRA Fit 34 | Otro espesor | Otro espesor | Otro espesor | Otro espesor |
+| Ursa | URSA TERRA Fit 34 | No: otro espesor | No: otro espesor | No: otro espesor | No: otro espesor |
 | Ursa | URSA TERRA Plus 32 T0003 | **Cumple** | **Cumple** | **Cumple** | **Cumple** |
 | Knauf Insulation | Ultracoustic + R | No cumple | No cumple | No cumple | No cumple |
-| Knauf Insulation | Naturboard Silence | **Cumple** | **Cumple** | **Cumple** | Otro espesor |
+| Knauf Insulation | Naturboard Silence | **Cumple** | **Cumple** | **Cumple** | No: otro espesor |
 | Rockwool | Alpharock-E 225 | A confirmar | A confirmar | A confirmar | A confirmar |
 
-**Cumple**: material, espesor, λ y Euroclase conformes. **Otro espesor**: cumple prestaciones pero no se fabrica en ese espesor. **No cumple**: λ peor que el exigido o formato distinto. \* Rockcalm 211 cumple según su ficha (agosto de 2021), pero ya no figura en la web de Rockwool España y un distribuidor oficial lo da por descatalogado.
+**Cumple**: material, espesor, λ y Euroclase conformes. **No: otro espesor**: NO cumple la partida en ese espesor porque no se fabrica en él (sus prestaciones sí serían válidas). **No cumple**: λ peor que el exigido o formato distinto. \* Rockcalm 211 cumple según su ficha (agosto de 2021), pero ya no figura en la web de Rockwool España y un distribuidor oficial lo da por descatalogado.
 
 Datos abiertos (CC BY 4.0): [productos_por_partida.csv](../productos_por_partida.csv). Si usas estos datos, cita: Seked (seked.co).

@@ -15,7 +15,7 @@ Una página por partida, con el precio mediano en presupuestos de licitaciones p
 | [P2143-4RR3](P2143-4RR3.md) | Arranque de pavimento de terrazo | 10,18 €/m² | 13 |
 | [P2143-4RR5](P2143-4RR5.md) | Arranque de revestimiento de peldaño | 7,27 €/m | 3 |
 | [P2143-4RR9](P2143-4RR9.md) | Arranque de recrecido de mortero hasta 5 cm | 14,95 €/m² | 12 |
-| [P2145-4RS0](P2145-4RS0.md) | Arranque de reja metálica | 8,53 €/m² | 4 |
+| [P2145-4RS0](P2145-4RS0.md) | Arranque de reja metálica | 8,02 €/m² | 3 |
 | [P2145-4RS2](P2145-4RS2.md) | Arranque de barandilla metálica | 8,35 €/m | 4 |
 | [P214E-MBWW](P214E-MBWW.md) | Desmontaje de barandilla metálica | 12,36 €/m | 4 |
 | [P214I-AKZK](P214I-AKZK.md) | Derribo de falso techo de yeso | 7,97 €/m² | 7 |
@@ -44,12 +44,12 @@ Una página por partida, con el precio mediano en presupuestos de licitaciones p
 | [P21GL-HCXQ](P21GL-HCXQ.md) | Arranque de línea eléctrica sobre bandeja | 0,64 €/m | 4 |
 | [P21GL-HCXV](P21GL-HCXV.md) | Arranque de línea eléctrica entubada | 0,15 €/m | 4 |
 | [P21GN-4RUK](P21GN-4RUK.md) | Arranque de luminaria de superficie | 2,93 €/ud | 4 |
-| [P21GP-4RVM](P21GP-4RVM.md) | Arranque de instalación de agua (100 m2) | 271,59 €/ud | 10 |
+| [P21GP-4RVM](P21GP-4RVM.md) | Arranque de instalación de agua (100 m2) | 271,59 €/ud | 8 |
 | [P21GS-4RVA](P21GS-4RVA.md) | Arranque de bidé | 13,04 €/ud | 3 |
 | [P21GS-4RVE](P21GS-4RVE.md) | Arranque de fregadero | 16,10 €/ud | 6 |
 | [P21GS-4RVG](P21GS-4RVG.md) | Arranque de lavabo | 19,24 €/ud | 14 |
 | [P21GS-4RVJ](P21GS-4RVJ.md) | Arranque de plato de ducha | 28,09 €/ud | 6 |
-| [P21GT-4RV6](P21GT-4RV6.md) | Arranque puntual de tubos eléctricos vistos | 1,19 €/m | 6 |
+| [P21GT-4RV6](P21GT-4RV6.md) | Arranque puntual de tubos eléctricos vistos | 1,20 €/m | 5 |
 | [P21Q2-8GXP](P21Q2-8GXP.md) | Retirada de papelera anclada al suelo | 5,66 €/ud | 3 |
 | [P21Q2-8GXR](P21Q2-8GXR.md) | Retirada de banco de madera | 14,24 €/ud | 3 |
 | [P21Z2-4RXK](P21Z2-4RXK.md) | Corte en pared cerámica de 6 a 8 cm | 7,91 €/m | 3 |
@@ -60,24 +60,24 @@ Una página por partida, con el precio mediano en presupuestos de licitaciones p
 | [P2255-DPIK](P2255-DPIK.md) | Relleno y compactado de zanja con arena y tierra | 32,70 €/m³ | 4 |
 | [P310-D51K](P310-D51K.md) | Armadura de zanjas y pozos B500S | 1,81 €/kg | 7 |
 | [P3Z3-D53G](P3Z3-D53G.md) | Capa de limpieza de hormigón de 10 cm | 17,28 €/m² | 4 |
-| [P446-DMC6](P446-DMC6.md) | Acero S275JR para elementos de anclaje | 2,55 €/kg | 4 |
+| [P446-DMC6](P446-DMC6.md) | Acero S275JR para elementos de anclaje | 2,50 €/kg | 3 |
 | [P4C3-4SK5](P4C3-4SK5.md) | Apuntalamiento de techo hasta 3 m | 23,96 €/m² | 3 |
 | [P4D9-4SMH](P4D9-4SMH.md) | Encofrado de madera para dado de apoyo | 51,08 €/m² | 4 |
 | [P4FF-EGW4](P4FF-EGW4.md) | Pared estructural de ladrillo perforado de 14 cm | 347,31 €/m³ | 3 |
 | [P4Z5-HAM1](P4Z5-HAM1.md) | Relleno de apoyos con mortero sin retracción | 2,03 €/dm3 | 5 |
 | [P6126-58OL](P6126-58OL.md) | Cerramiento de ladrillo hueco de 14 cm | 44,96 €/m² | 3 |
 | [P662-6YAG](P662-6YAG.md) | Módulo frontal de cabina sanitaria fenólica de 160 cm | 422,40 €/ud | 3 |
-| [P662-6YAH](P662-6YAH.md) | Mampara fenólica entre cabinas sanitarias 160 cm | 299,09 €/ud | 7 |
-| [P7D6-613K](P7D6-613K.md) | Pintura intumescente en perfiles de acero, 1500 µm | 49,53 €/m² | 7 |
-| [P7DB-65O3](P7DB-65O3.md) | Sellado intumescente de paso de instalaciones | 319,04 €/m² | 4 |
+| [P662-6YAH](P662-6YAH.md) | Mampara fenólica entre cabinas sanitarias 160 cm | 297,62 €/ud | 6 |
+| [P7D6-613K](P7D6-613K.md) | Pintura intumescente en perfiles de acero, 1500 µm | 49,13 €/m² | 6 |
+| [P7DB-65O3](P7DB-65O3.md) | Sellado intumescente de paso de instalaciones | 316,08 €/m² | 3 |
 | [P811-3FBV](P811-3FBV.md) | Enfoscado maestreado en pared interior | 22,06 €/m² | 3 |
 | [P815-3FMP](P815-3FMP.md) | Enlucido de yeso maestreado, acabado con escayola | 16,25 €/m² | 6 |
-| [P815-3FMX](P815-3FMX.md) | Enlucido de yeso a buena vista, acabado escayola | 9,45 €/m² | 5 |
+| [P815-3FMX](P815-3FMX.md) | Enlucido de yeso a buena vista, acabado escayola | 8,80 €/m² | 4 |
 | [P815-3FMZ](P815-3FMZ.md) | Enlucido de yeso en techo | 10,30 €/m² | 3 |
 | [P815-3FN4](P815-3FN4.md) | Enlucido de yeso maestreado, acabado con yeso C6 | 14,49 €/m² | 4 |
 | [P815-3FNC](P815-3FNC.md) | Enlucido de yeso en paramento vertical | 10,06 €/m² | 4 |
 | [P846-9JNA](P846-9JNA.md) | Falso techo PYL estándar (A) 15 mm | 39,63 €/m² | 5 |
-| [P846-9JO6](P846-9JO6.md) | Falso techo de yeso laminado hidrófugo 12,5 mm | 38,96 €/m² | 5 |
+| [P846-9JO6](P846-9JO6.md) | Falso techo de yeso laminado hidrófugo 12,5 mm | 38,72 €/m² | 4 |
 | [P846-9JO8](P846-9JO8.md) | Falso techo de placa de yeso laminado 12,5 mm | 35,08 €/m² | 7 |
 | [P84N-A82C](P84N-A82C.md) | Formación de cajón en falso techo de PYL | 48,55 €/m² | 3 |
 | [P84O-AHFA](P84O-AHFA.md) | Registro 50x50 en falso techo PYL (hoja hasta 30 mm) | 73,03 €/ud | 6 |
@@ -88,7 +88,7 @@ Una página por partida, con el precio mediano en presupuestos de licitaciones p
 | [P89E-4VV7](P89E-4VV7.md) | Pintura de puertas ciegas de acero con esmalte sintético | 26,99 €/m² | 3 |
 | [P89H-4V77](P89H-4V77.md) | Pintura al silicato en paramento exterior de cemento | 11,21 €/m² | 4 |
 | [P89H-4V7G](P89H-4V7G.md) | Pintura plástica en fachada de cemento | 6,70 €/m² | 4 |
-| [P89I-4V8J](P89I-4V8J.md) | Pintura plástica tixotrópica en techo de yeso | 9,59 €/m² | 5 |
+| [P89I-4V8J](P89I-4V8J.md) | Pintura plástica tixotrópica en techo de yeso | 9,55 €/m² | 4 |
 | [P89I-4V8K](P89I-4V8K.md) | Pintura plástica tixotrópica en pared de yeso | 7,75 €/m² | 3 |
 | [P89I-4V8P](P89I-4V8P.md) | Pintura acrílica en pared de yeso, dos capas | 10,30 €/m² | 7 |
 | [P89I-4V8R](P89I-4V8R.md) | Pintura plástica lisa en techo de yeso | 6,65 €/m² | 18 |
@@ -98,11 +98,11 @@ Una página por partida, con el precio mediano en presupuestos de licitaciones p
 | [P93G-57Q2](P93G-57Q2.md) | Recrecido de mortero de cemento de 4 cm | 13,01 €/m² | 5 |
 | [P9U4-H8J5](P9U4-H8J5.md) | Rodapié de DM hidrófugo de 10 cm para pintar | 9,03 €/m | 5 |
 | [P9U8-4Z7X](P9U8-4Z7X.md) | Rodapié de gres extruido esmaltado | 9,16 €/m | 3 |
-| [P9U9-HAAP](P9U9-HAAP.md) | Rodapié sintético de 7 cm | 7,13 €/ml | 5 |
-| [P9U9-HAAS](P9U9-HAAS.md) | Rodapié de resina y polvo de mármol de 9,5 cm | 7,20 €/m | 5 |
+| [P9U9-HAAP](P9U9-HAAP.md) | Rodapié sintético de 7 cm | 7,05 €/ml | 4 |
+| [P9U9-HAAS](P9U9-HAAS.md) | Rodapié de resina y polvo de mármol de 9,5 cm | 7,36 €/m | 4 |
 | [PAN6-BFX5](PAN6-BFX5.md) | Precerco para puerta corredera empotrada | 194,86 €/ud | 3 |
 | [PAQA-BG5O](PAQA-BG5O.md) | Hoja de puerta corredera empotrada 80x210 DM | 243,08 €/ud | 6 |
-| [PB13-61TX](PB13-61TX.md) | Barandilla de acero para pintar de 120 a 140 cm | 131,19 €/m | 4 |
+| [PB13-61TX](PB13-61TX.md) | Barandilla de acero para pintar de 120 a 140 cm | 126,77 €/m | 3 |
 | [PB1C-61TY](PB1C-61TY.md) | Pasamanos de tubo redondo D 30-50 mm pintado | 29,99 €/m | 4 |
 | [PC16-5NML](PC16-5NML.md) | Espejo de luna incolora de 5 mm | 105,97 €/m² | 4 |
 | [PC16-5NMM](PC16-5NMM.md) | Espejo incoloro de 3 mm | 68,27 €/m² | 4 |

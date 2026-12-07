@@ -66,7 +66,7 @@ Una página por partida, con el precio mediano en presupuestos de licitaciones p
 | [P4FF-EGW4](P4FF-EGW4.md) | Pared estructural de ladrillo perforado de 14 cm | 347,31 €/m³ | 3 |
 | [P4Z5-HAM1](P4Z5-HAM1.md) | Relleno de apoyos con mortero sin retracción | 2,03 €/dm3 | 5 |
 | [P6126-58OL](P6126-58OL.md) | Cerramiento de ladrillo hueco de 14 cm | 44,96 €/m² | 3 |
-| [P662-6YAG](P662-6YAG.md) | Módulo frontal de cabina sanitaria fenólica de 160 cm | 422,40 €/ud | 3 |
+| [P662-6YAG](P662-6YAG.md) | Módulo frontal de cabina sanitaria fenólica de 160 cm | 413,66 €/ud | 2 |
 | [P662-6YAH](P662-6YAH.md) | Mampara fenólica entre cabinas sanitarias 160 cm | 297,62 €/ud | 6 |
 | [P7D6-613K](P7D6-613K.md) | Pintura intumescente en perfiles de acero, 1500 µm | 49,13 €/m² | 6 |
 | [P7DB-65O3](P7DB-65O3.md) | Sellado intumescente de paso de instalaciones | 316,08 €/m² | 3 |

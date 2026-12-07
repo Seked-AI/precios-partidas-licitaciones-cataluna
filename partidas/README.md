@@ -70,12 +70,16 @@ Una página por partida, con el precio mediano en presupuestos de licitaciones p
 | [P662-6YAH](P662-6YAH.md) | Mampara fenólica entre cabinas sanitarias 160 cm | 297,62 €/ud | 6 |
 | [P7D6-613K](P7D6-613K.md) | Pintura intumescente en perfiles de acero, 1500 µm | 49,13 €/m² | 6 |
 | [P7DB-65O3](P7DB-65O3.md) | Sellado intumescente de paso de instalaciones | 316,08 €/m² | 3 |
+| [P811-3F9B](P811-3F9B.md) | Enfoscado maestreado interior con mortero mixto | 32,09 €/m² | 3 |
+| [P811-3FBS](P811-3FBS.md) | Enfoscado a buena vista interior con mortero de cal | 26,19 €/m² | 3 |
 | [P811-3FBV](P811-3FBV.md) | Enfoscado maestreado en pared interior | 22,06 €/m² | 3 |
+| [P811-3FFT](P811-3FFT.md) | Enfoscado a buena vista exterior a más de 3 m | 32,04 €/m² | 3 |
 | [P815-3FMP](P815-3FMP.md) | Enlucido de yeso maestreado, acabado con escayola | 16,25 €/m² | 6 |
 | [P815-3FMX](P815-3FMX.md) | Enlucido de yeso a buena vista, acabado escayola | 8,80 €/m² | 4 |
 | [P815-3FMZ](P815-3FMZ.md) | Enlucido de yeso en techo | 10,30 €/m² | 3 |
 | [P815-3FN4](P815-3FN4.md) | Enlucido de yeso maestreado, acabado con yeso C6 | 14,49 €/m² | 4 |
 | [P815-3FNC](P815-3FNC.md) | Enlucido de yeso en paramento vertical | 10,06 €/m² | 4 |
+| [P824-3R8I](P824-3R8I.md) | Alicatado con gres extruido esmaltado (16–25 piezas/m²) | 33,57 €/m² | 3 |
 | [P846-9JNA](P846-9JNA.md) | Falso techo PYL estándar (A) 15 mm | 39,63 €/m² | 5 |
 | [P846-9JO6](P846-9JO6.md) | Falso techo de yeso laminado hidrófugo 12,5 mm | 38,72 €/m² | 4 |
 | [P846-9JO8](P846-9JO8.md) | Falso techo de placa de yeso laminado 12,5 mm | 35,08 €/m² | 7 |
@@ -98,6 +102,7 @@ Una página por partida, con el precio mediano en presupuestos de licitaciones p
 | [P93G-57Q2](P93G-57Q2.md) | Recrecido de mortero de cemento de 4 cm | 13,01 €/m² | 5 |
 | [P9U4-H8J5](P9U4-H8J5.md) | Rodapié de DM hidrófugo de 10 cm para pintar | 9,03 €/m | 5 |
 | [P9U8-4Z7X](P9U8-4Z7X.md) | Rodapié de gres extruido esmaltado | 9,16 €/m | 3 |
+| [P9U8-4Z8O](P9U8-4Z8O.md) | Rodapié de gres porcelánico de 8 cm | 8,32 €/m | 3 |
 | [P9U9-HAAP](P9U9-HAAP.md) | Rodapié sintético de 7 cm | 7,05 €/ml | 4 |
 | [P9U9-HAAS](P9U9-HAAS.md) | Rodapié de resina y polvo de mármol de 9,5 cm | 7,36 €/m | 4 |
 | [PAN6-BFX5](PAN6-BFX5.md) | Precerco para puerta corredera empotrada | 194,86 €/ud | 3 |

@@ -9,8 +9,8 @@ Partida: aislamiento acústico en tabique de placa de yeso laminado (pladur) con
 | Fabricante | Producto | 40 mm | 50 mm | 60 mm | 80 mm |
 |---|---|---|---|---|---|
 | Rockwool | Alpharock Premium | **Cumple** | **Cumple** | **Cumple** | **Cumple** |
-| Rockwool | Rockcalm 211 | **Cumple\*** | **Cumple\*** | **Cumple\*** | **Cumple\*** |
-| Isover | arena APTA | No: otro espesor | No: otro espesor | No: otro espesor | No: otro espesor |
+| Rockwool | Rockcalm 211 | **Cumple\*** (fuera de catálogo) | **Cumple\*** (fuera de catálogo) | **Cumple\*** (fuera de catálogo) | **Cumple\*** (fuera de catálogo) |
+| Isover | arena APTA | No: otro espesor (la ficha actual no incluye 40 mm; si ves un certificado que sí lo incluye, comprueba que siga vigente) | No: otro espesor | No: otro espesor | No: otro espesor |
 | Ursa | URSA TERRA T18P (panel) / T18R (enrollado) | No: otro espesor | **Cumple** | No: otro espesor | No: otro espesor |
 | Knauf Insulation | Ultracoustic Plus P (Ultracoustic + P) | No: otro espesor | A confirmar | A confirmar | No: otro espesor |
 | Knauf Insulation | Ultracoustic Neo P | No cumple | No cumple | No cumple | No cumple |

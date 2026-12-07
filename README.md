@@ -16,6 +16,27 @@ Qué lana mineral cumple en tabique de pladur, por espesor (40, 50, 60 y 80 mm):
 
 El BEDEC cambió su codificación (por ejemplo, K21A3011 pasó a P2140-4RRN). La columna `codigos_antiguos` solo se rellena cuando un presupuesto público muestra el código antiguo seguido exactamente del mismo texto de partida (36 partidas). Excepción: P846-9JO5 ↔ E8449220/K8449220 tiene la misma especificación con la redacción anterior del BEDEC. Los precios son solo los publicados con el código nuevo.
 
+
+## Guías de precio
+
+Precio por m² o por unidad de trabajos habituales de obra y reforma, calculado con las medianas de este dataset (ejecución material, y con gastos generales, beneficio e IVA):
+
+- [Precio de quitar azulejos por m² (2026): 11,46 €/m²](https://seked.co/partidas/precio-quitar-azulejos-m2/)
+- [Precio de levantar suelo de baldosas por m² (2026): 7,48 €/m²](https://seked.co/partidas/precio-levantar-suelo-baldosas-m2/)
+- [Precio de derribar un tabique por m² (2026): desde 7,31 €/m²](https://seked.co/partidas/precio-derribar-tabique-m2/)
+- [Precio de quitar una puerta con su marco (2026): 12,29 €](https://seked.co/partidas/precio-quitar-puerta/)
+- [Precio de pintar por m² (2026): 5,70 €/m² pared, 6,65 €/m² techo](https://seked.co/partidas/precio-pintar-m2/)
+- [Precio del falso techo de pladur por m² (2026): 35,08 €/m²](https://seked.co/partidas/precio-falso-techo-pladur-m2/)
+- [Precio del enlucido de yeso por m² (2026): 16,25 €/m²](https://seked.co/partidas/precio-enlucido-yeso-m2/)
+- [Precio de picar paredes por m² (2026): desde 9,97 €/m²](https://seked.co/partidas/precio-picar-paredes-m2/)
+- [Precio de quitar sanitarios (2026): inodoro 17,63 €, lavabo 19,24 €](https://seked.co/partidas/precio-quitar-inodoro-lavabo-ducha/)
+- [Precio del rodapié colocado por metro (2026): 9,03 €/m](https://seked.co/partidas/precio-rodapie-metro/)
+- [Precio de quitar una ventana con su marco (2026): 23,27 €](https://seked.co/partidas/precio-quitar-ventana/)
+- [Precio de un extintor de 6 kg con soporte (2026): 58,09 €](https://seked.co/partidas/precio-extintor-6-kg/)
+- [Precio de una barra abatible para baño adaptado (2026): 303,32 €](https://seked.co/partidas/precio-barra-abatible-bano-adaptado/)
+- [Precio de la pintura intumescente por m² (2026): 49,13 €/m²](https://seked.co/partidas/precio-pintura-intumescente-m2/)
+- [Precio de un espejo a medida por m² (2026): 68,27 €/m²](https://seked.co/partidas/precio-espejo-a-medida-m2/)
+
 ## Productos que cumplen cada partida
 
 Para 10 partidas de aislamiento acústico y tabiquería de placa de yeso laminado, comprobamos producto a producto si cumple los requisitos de la partida (material, espesor, conductividad λ, Euroclase) según la ficha técnica pública del fabricante. Archivo: `productos_por_partida.csv` (140 comprobaciones, cada una con su ficha técnica). Un λ menor (mejor) que el exigido cumple; uno mayor no. Incluye los productos que nombran ChatGPT, Claude, Gemini y Google AI Mode cuando se les pregunta por estas partidas (prueba del 30/11/2026). Rockcalm 211 y Alpharock-E 225 ya no figuran en la web de Rockwool España.

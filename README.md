@@ -1,6 +1,6 @@
 # Precios de partidas de obra en licitaciones públicas de Cataluña (BEDEC) y productos que las cumplen
 
-Precios unitarios reales de **170 partidas de obra** (códigos BEDEC del ITeC) extraídos de **943 precios de presupuestos de licitaciones públicas** publicados en la [Plataforma de serveis de contractació pública](https://contractaciopublica.cat), 2022–2026.
+Precios unitarios reales de **175 partidas de obra** (códigos BEDEC del ITeC) extraídos de **958 precios de presupuestos de licitaciones públicas** publicados en la [Plataforma de serveis de contractació pública](https://contractaciopublica.cat), 2022–2026.
 
 Cada precio está comprobado en el propio documento (cantidad × precio = importe, o precio en letras del cuadro de precios) y enlaza al PDF y a la licitación. Precio de ejecución material, sin gastos generales, beneficio industrial ni IVA.
 
@@ -314,6 +314,11 @@ Ficha: https://seked.co/partidas/techo-flotante-pyl-lana-mineral-60-mm/
 | PJ43-HA1G | — | [Dosificador de jabón de latón cromado de 500 cc (PJ43-HA1G): precio en licitaciones](https://seked.co/partidas/precio-dosificador-jabon-laton-cromado-500-cc-pj43-ha1g/) | 78,78 €/ud | 76,87–83,18 | 3 | [ca](https://seked.co/partidas/preu-dosificador-sabo-llauto-cromat-500-cc-pj43-ha1g/) |
 | P2242-53C6 | — | [Repaso y compactación de explanada al 95 % PM (P2242-53C6): precio en licitaciones](https://seked.co/partidas/precio-repaso-compactacion-explanada-95-pm-p2242-53c6/) | 2,66 €/m² | 2,08–3,18 | 3 | [ca](https://seked.co/partidas/preu-repas-piconatge-esplanada-95-pm-p2242-53c6/) |
 | P4FF-EGW4 | — | [Pared estructural de ladrillo perforado de 14 cm (P4FF-EGW4): precio en licitaciones](https://seked.co/partidas/precio-pared-estructural-ladrillo-perforado-14-cm-p4ff-egw4/) | 347,31 €/m³ | 340,13–365,98 | 3 | [ca](https://seked.co/partidas/preu-paret-estructural-mao-calat-14-cm-p4ff-egw4/) |
+| P811-3F9B | — | [Enfoscado maestreado interior con mortero mixto (P811-3F9B): precio en licitaciones](https://seked.co/partidas/precio-enfoscado-maestreado-interior-mortero-mixto-p811-3f9b/) | 32,09 €/m² | 29,44–36,98 | 3 | [ca](https://seked.co/partidas/preu-arrebossat-reglejat-interior-morter-mixt-p811-3f9b/) |
+| P811-3FBS | — | [Enfoscado a buena vista interior con mortero de cal (P811-3FBS): precio en licitaciones](https://seked.co/partidas/precio-enfoscado-buena-vista-interior-mortero-cal-p811-3fbs/) | 26,19 €/m² | 19,87–27,05 | 3 | [ca](https://seked.co/partidas/preu-arrebossat-bona-vista-interior-morter-calc-p811-3fbs/) |
+| P811-3FFT | — | [Enfoscado a buena vista exterior a más de 3 m (P811-3FFT): precio en licitaciones](https://seked.co/partidas/precio-enfoscado-buena-vista-exterior-mas-3-m-p811-3fft/) | 32,04 €/m² | 31,34–62,59 | 3 | [ca](https://seked.co/partidas/preu-arrebossat-bona-vista-exterior-mes-3-m-p811-3fft/) |
+| P824-3R8I | — | [Alicatado con gres extruido esmaltado (16–25 piezas/m²) (P824-3R8I): precio en licitaciones](https://seked.co/partidas/precio-alicatado-gres-extruido-esmaltado-p824-3r8i/) | 33,57 €/m² | 32,29–41,44 | 3 | [ca](https://seked.co/partidas/preu-enrajolat-gres-extruit-esmaltat-p824-3r8i/) |
+| P9U8-4Z8O | — | [Rodapié de gres porcelánico de 8 cm (P9U8-4Z8O): precio en licitaciones](https://seked.co/partidas/precio-rodapie-gres-porcelanico-8-cm-p9u8-4z8o/) | 8,32 €/m | 8,29–9,28 | 3 | [ca](https://seked.co/partidas/preu-socol-gres-porcellanic-8-cm-p9u8-4z8o/) |
 
 ## También en Kaggle
 

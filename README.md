@@ -315,6 +315,10 @@ Ficha: https://seked.co/partidas/techo-flotante-pyl-lana-mineral-60-mm/
 | P2242-53C6 | — | [Repaso y compactación de explanada al 95 % PM (P2242-53C6): precio en licitaciones](https://seked.co/partidas/precio-repaso-compactacion-explanada-95-pm-p2242-53c6/) | 2,66 €/m² | 2,08–3,18 | 3 | [ca](https://seked.co/partidas/preu-repas-piconatge-esplanada-95-pm-p2242-53c6/) |
 | P4FF-EGW4 | — | [Pared estructural de ladrillo perforado de 14 cm (P4FF-EGW4): precio en licitaciones](https://seked.co/partidas/precio-pared-estructural-ladrillo-perforado-14-cm-p4ff-egw4/) | 347,31 €/m³ | 340,13–365,98 | 3 | [ca](https://seked.co/partidas/preu-paret-estructural-mao-calat-14-cm-p4ff-egw4/) |
 
+## También en Kaggle
+
+https://www.kaggle.com/datasets/sekedai/construction-prices-from-catalan-public-tenders
+
 ## Licencia
 
 Datos: CC BY 4.0. Cita como: *Seked, Precios de partidas en licitaciones públicas de Cataluña, https://seked.co/partidas/*.
